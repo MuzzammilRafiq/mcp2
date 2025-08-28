@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "time": {
+      "command": "bun",
+      "args": ["node/time-server.ts"],
+      "env": {}
+    },
+    "terminal": {
+      "command": "bun",
+      "args": ["terminal/index.js"],
+      "env": {}
+    }
+  }
+}
